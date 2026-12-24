@@ -72,3 +72,13 @@ This website and these notices are governed by the laws of the Republic of Mauri
 **Propriété intellectuelle :** contenus protégés par le Copyright Act 2014 et l'Industrial Property Act 2019.
 
 **Droit applicable :** droit de la République de Maurice.
+
+<!-- Keep the next block only if the site targets consumers in France, Réunion or Mayotte (EU-FR-02). -->
+
+[[Si le site s'adresse à des consommateurs en France, à La Réunion ou à Mayotte :
+
+**Directeur de la publication :** [[nom]].
+
+**Hébergeur :** [[nom, adresse, téléphone]].
+
+**Médiateur de la consommation :** [[nom, adresse, site internet]]. ]]

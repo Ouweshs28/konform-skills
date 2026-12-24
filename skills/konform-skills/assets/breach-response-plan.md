@@ -50,12 +50,16 @@ The 72-hour clock starts when you **become aware** of the breach.
 
 ### Other notifications (if they apply)
 
-- **CERT-MU** (voluntary, technical help): MAUCORS https://maucors.govmu.org, incident@cert.govmu.org, hotline 800 2378.
+- **CERT-MU** (voluntary, technical help): Cyber@86999, call 86999 (it replaced MAUCORS+ on 10 December 2026).
 - **Police (Cybercrime Unit)** for criminal attacks such as extortion or intrusion.
 - **Critical information infrastructure** owners: report incidents affecting national security, public safety or the public interest under the Cybersecurity and Cybercrime Act 2021 s.35.
 - **EU/UK**: if the GDPR or UK GDPR applies, notify the competent supervisory authority within 72 hours unless the breach is unlikely to result in a risk (GDPR Art. 33), and individuals if high risk (Art. 34).
 - **Payment cards**: inform your acquirer/payment provider immediately.
 - Insurers, banks, partners and clients under contract.
+
+### If you publish an app or downloadable software in the EU
+
+Since 11 September 2026 the Cyber Resilience Act (Regulation (EU) 2024/2847, Art. 14) requires makers of installed software to report **actively exploited vulnerabilities** and severe incidents through the EU reporting platform: early warning within **24 hours**, notification within **72 hours**, then a final report. Ordinary websites are not covered.
 
 ### After the incident
 

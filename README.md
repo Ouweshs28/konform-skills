@@ -14,25 +14,39 @@ It works with Claude Code, GitHub Copilot, Cursor, OpenAI Codex, Gemini CLI, Goo
 
 Ask your agent *"Is this site compliant?"* and the `konform-skills` skill will:
 
-1. **Scope**: work out which laws apply (Mauritius, plus EU/Réunion, UK, US, South Africa, India...) from your code: currencies, locales, shipping zones, trackers, legal pages.
+1. **Scope**: work out which laws apply (Mauritius, plus EU/Réunion, UK, Switzerland, US, South Africa, India, Australia, UAE...) from your code: currencies, locales, shipping zones, trackers, legal pages.
 2. **Inventory** the repository: forms and the personal data they collect, cookies, trackers and SDKs, consent handling, data transfers abroad, security configuration, legal pages.
-3. **Evaluate** it against 100+ checks, each with its legal basis (e.g. *DPA 2017 s.23(2)(i)*).
+3. **Evaluate** it against 180+ checks, each with its legal basis (e.g. *DPA 2017 s.23(2)(i)*).
 4. **Report**: write `compliance-report.md` with `path:line` evidence, severity, the law, and the fix.
 5. **Fix** (with your approval): consent gating, privacy notice (English and French), cookie policy, security headers, form wording, footer details and more.
 
+It also does more than full audits ([modes](skills/konform-skills/references/modes.md)):
+
+| Ask | You get |
+|---|---|
+| *"Quick compliance check"* | The ten things most likely to hurt, in the chat |
+| *"Review this pull request for compliance"* | Only what the change introduces, and the duties it creates outside the code |
+| *"We fixed the findings, check again"* | An updated report showing what is fixed, open, returned or new |
+| *"I'm starting a new booking site, what do I need?"* | Laws, licences and design decisions before you write code |
+| *"Write our record of processing"* | A document based on what the code really does |
+
+Add a `konform.md` file to your repository ([template](skills/konform-skills/assets/konform-profile-template.md)) and the skill stops asking the same questions at every audit.
 ## What it checks
 
 **Mauritius (primary)**
 
-- Data Protection Act 2017: privacy notice items (s.23), lawful basis and consent (ss.24, 28), children under 16 (s.30), special categories (s.29), security (s.31), transfers abroad (s.36), rights (ss.37-41), breach notification within 72 hours (s.25), registration with the Data Protection Office (s.14), data protection officer (s.22 and the DPO Regulations 2026: DPO contact on your website from 1 January 2027).
-- E-commerce, consumer protection, business identification, VAT and MRA e-invoicing, cybersecurity and cybercrime, ICT Act, copyright, accessibility and equal opportunities, and sector rules (financial services, virtual assets, gambling, tourism, health, real estate, children).
+- Data Protection Act 2017: privacy notice items (s.23), lawful basis and consent (ss.24, 28), children under 16 (s.30), special categories (s.29), security (s.31), transfers abroad (s.36), rights (ss.37-41), breach notification within 72 hours (s.25), registration with the Data Protection Office (s.14), data protection officer (s.22 and the DPO Regulations 2026: DPO contact published on your website or premises from 1 January 2027).
+- E-commerce, consumer protection, business identification, VAT and MRA e-invoicing, cybersecurity and cybercrime, ICT Act, copyright, national symbols, accessibility and equal opportunities.
+- Sector rules: financial services and lending, virtual assets, gambling, tourism, health, real estate, children, food, instalments and hire purchase, job adverts, recruitment, doctors and lawyers, education, streaming.
 
 **International (when your audience triggers it)**
 
-- EU: GDPR, ePrivacy cookie consent (CNIL / EDPB standards), Consumer Rights Directive (incl. the withdrawal button required since 19 June 2026), Digital Services Act, European Accessibility Act, AI Act transparency.
+- EU: GDPR, ePrivacy cookie consent (CNIL / EDPB standards), Consumer Rights Directive (incl. the withdrawal button required since 19 June 2026), package travel, telephone marketing to France, Digital Services Act, European Accessibility Act, AI Act transparency.
 - UK: UK GDPR, PECR as amended by the Data (Use and Access) Act 2025, consumer law, Online Safety Act.
 - US: CalOPPA, CCPA/CPRA and state privacy laws, COPPA, CAN-SPAM, ADA.
-- South Africa (POPIA, ECTA), India (DPDP Act and Rules), and quick notes for Canada, Brazil, Kenya, Nigeria, Seychelles and Madagascar.
+- South Africa (POPIA, ECTA), India (DPDP Act and Rules), Switzerland, Australia, UAE, China, Canada, Kenya, Singapore, and quick notes for Brazil, Nigeria, Seychelles and Madagascar.
+
+**Mobile apps and AI**: iOS and Android permissions, privacy manifests, account deletion, store rules (labelled as policy, not law); personal data in prompts, provider retention, access control in retrieval, agent actions (OWASP Top 10 for LLM Applications 2026).
 
 **Technical baseline**: HTTPS and security headers, cookie flags, password storage, secrets, PII in logs, OWASP Top 10:2025, PCI DSS 4.0.1 for payment pages, WCAG 2.2 AA accessibility.
 
@@ -74,6 +88,8 @@ Open your website's repository in your agent and ask, for example:
 - *"Is our cookie banner compliant? We have visitors from Réunion and France."*
 - *"Audit our privacy policy and forms against the Data Protection Act 2017."*
 - *"We're adding Google Analytics and a WhatsApp chat button - what do we need to change?"*
+- *"Quick check before we launch tomorrow."*
+- *"Review this branch for privacy issues."*
 - *"Fix the critical and high findings from compliance-report.md."*
 - *"Vérifie la conformité de ce site à la loi mauricienne et au RGPD."*
 
@@ -95,19 +111,24 @@ Most agents also let you call the skill explicitly: `/konform-skills` (Claude Co
 skills/konform-skills/
 ├── SKILL.md                          # the workflow the agent follows
 ├── references/                       # loaded only when needed
+│   ├── modes.md                      # quick check, change review, re-audit, new projects
 │   ├── scoping.md                    # which laws apply
 │   ├── repo-scan-playbook.md         # where to look in each stack, what to search for
 │   ├── third-party-services.md       # trackers, widgets, SDKs, consent tools
 │   ├── checks-mauritius.md           # MU-DPA-* data protection checks
-│   ├── checks-mauritius-business.md  # MU-ECOM, MU-CYB, MU-IP, MU-A11Y, MU-SECT checks
-│   ├── checks-international.md       # EU, UK, US, ZA, IN ... checks
+│   ├── checks-mauritius-business.md  # MU-ECOM, MU-CYB, MU-IP, MU-A11Y checks
+│   ├── checks-mauritius-sectors.md   # MU-SECT: licences and sector rules
+│   ├── checks-eu.md                  # EU, France and Réunion
+│   ├── checks-international.md       # UK, CH, US, ZA, IN, AU, AE ... checks
 │   ├── checks-security-accessibility.md
+│   ├── checks-mobile.md              # iOS and Android apps
+│   ├── checks-ai.md                  # chatbots, LLM features, agents
 │   ├── mauritius-law-digest.md       # section-by-section Mauritian law, with sources
 │   └── remediation-patterns.md       # code fixes per stack
 └── assets/                           # report and document templates (EN + FR)
 ```
 
-Everything is Markdown, following the [Agent Skills specification](https://agentskills.io/specification), so one folder works across agents. The repository also ships a Claude Code plugin marketplace (`.claude-plugin/marketplace.json`), a Gemini CLI extension manifest (`gemini-extension.json`) and an intentionally non-compliant example site with an answer key ([`examples/`](examples/README.md)) to test the skill.
+Everything is Markdown, following the [Agent Skills specification](https://agentskills.io/specification), so one folder works across agents. The repository also ships a Claude Code plugin marketplace (`.claude-plugin/marketplace.json`), a Gemini CLI extension manifest (`gemini-extension.json`) and two example sites with answer keys ([`examples/`](examples/README.md)) to test the skill: one full of problems, one mostly compliant to catch false alarms.
 
 ## Contributing
 
@@ -115,7 +136,7 @@ Laws change and Mauritius deserves great open tooling. Contributions are plain M
 
 ## Disclaimer
 
-This project provides general information to help with technical compliance work. It is not legal advice, may be incomplete or out of date, and does not create a lawyer-client relationship. Law reviewed: **11 October 2026**.
+This project provides general information to help with technical compliance work. It is not legal advice, may be incomplete or out of date, and does not create a lawyer-client relationship. Law reviewed: **24 December 2026**.
 
 ## License
 

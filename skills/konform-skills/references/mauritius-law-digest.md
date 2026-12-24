@@ -1,12 +1,12 @@
 # Mauritius law digest
 
-The Mauritian law behind `checks-mauritius.md` and `checks-mauritius-business.md`, with section numbers verified against official texts. Use it to explain findings and to answer "what does the law actually say?" questions; the checks already contain what an audit needs. **Law reviewed: 11 October 2026.** Mauritian statutes are published in English; quotes are from the official text.
+The Mauritian law behind `checks-mauritius.md`, `checks-mauritius-business.md` and `checks-mauritius-sectors.md`, with section numbers verified against official texts. Use it to explain findings and to answer "what does the law actually say?" questions; the checks already contain what an audit needs. **Law reviewed: 24 December 2026.** Mauritian statutes are published in English; quotes are from the official text.
 
 ## 1. Data Protection Act 2017 (Act No. 20 of 2017)
 
 - **In force** since 15 January 2018 (Proclamation No. 3 of 2018). It repealed the Data Protection Act 2004.
 - **Amendments:** s.44(1)(f) added by the COVID-19 (Miscellaneous Provisions) Act 2020 (Act No. 1 of 2020); s.3(8) added by the Child Sex Offender Register Act 2020 (Act No. 15 of 2020). No Finance Act has amended it.
-- **Pending (not law on 11 Oct 2026):** a Data Protection (Amendment) Bill aimed at EU adequacy (announced in Budget 2025-26, not yet introduced in the National Assembly); planned E-Privacy Regulations (consent for storing information on personal equipment; unsolicited direct marketing); a revision of registration fees.
+- **Not law on 24 December 2026:** a Data Protection (Amendment) Bill aimed at EU adequacy (announced in Budget 2025-26, not yet introduced in the National Assembly); planned E-Privacy Regulations (consent for storing information on personal equipment; unsolicited direct marketing); new fees regulations, approved by Cabinet on 11 December 2026; no published text found on 24 December 2026 (the public databases stopped at notices of 21 November 2026).
 - **Regulator:** the Data Protection Commissioner and the Data Protection Office (https://dataprotection.govmu.org). Online services, including registration, transfer, breach and DPIA e-forms: the e-DPO portal (https://dpo.govmu.org, MauPass login). Manual forms are no longer processed (since 5 December 2022).
 - **Official texts:** DPO consolidated Act https://dataprotection.govmu.org/Documents/DPA_2017.pdf (omits s.3(8)); MITCI consolidated Act https://mitci.govmu.org/mitci/wp-content/uploads/2025/05/Data-Protection-Act-2017.pdf
 
@@ -52,7 +52,7 @@ The Mauritian law behind `checks-mauritius.md` and `checks-mauritius-business.md
 
 - No person may act as controller or processor unless registered (s.14). The application describes the data, data subjects, special categories, purposes, recipients, **countries of transfer** and security measures (s.15(2)).
 - A certificate is valid for **3 years** (s.16(3)); apply for renewal at least 3 months before expiry (s.18(1)); notify changes within **14 days** (s.17; fine up to Rs 50,000).
-- Fees (Data Protection (Fees) Regulations 2020, GN 152 of 2020): Rs 1,000 (up to 5 employees), Rs 1,500 (6-25), Rs 2,500 (more than 25), per certificate; controller and processor capacities are registered separately. A fee increase was announced in June 2026 but not yet published.
+- Fees (Data Protection (Fees) Regulations 2020, GN 152 of 2020): Rs 1,000 (up to 5 employees), Rs 1,500 (6-25), Rs 2,500 (more than 25), per certificate; controller and processor capacities are registered separately. Cabinet approved replacement Fees Regulations on 11 December 2026 (including Rs 300 for manifestly excessive requests and certified copies); Cabinet did not state the new registration amounts, and no published text was found on 24 December 2026 (the public databases stopped at notices of 21 November 2026): check the current fee with the Data Protection Office before quoting it.
 - Not registering is prosecuted under the general penalty (s.43): up to Rs 200,000 and 5 years' imprisonment. The Office's deadline for unregistered organisations expired on 2 July 2026.
 - Public register search: https://dpo.govmu.org/dpoPortal/registerList.jsf
 
@@ -62,10 +62,11 @@ The Mauritian law behind `checks-mauritius.md` and `checks-mauritius-business.md
 - The **Data Protection (Designation, Tasks and Position of Data Protection Officers) Regulations 2026** (GN 117 of 2026, https://mitci.govmu.org/mitci/wp-content/uploads/2026/06/117_The-Data-Protection_Designation-Tasks-and-Position-of-Data-Protection-Officers_Reg.pdf), made 17 June 2026, **in force 1 January 2027**:
   - the DPO must be a **staff member** of the organisation (reg 3(1)); external DPOs are no longer accepted;
   - DPO particulars must be notified to the Office within 14 days of designation and of any change (reg 3(4));
-  - the DPO needs certification issued by the Data Protection Office (reg 5; the Office accepts only its own certification);
+  - the DPO needs certification issued by the Data Protection Office (reg 5), or by an accredited training institution approved by the Office (reg 5(d)); in practice only the Office's own at present;
   - "The controller shall publish the contact details of the data protection officer ... at a conspicuous place on its premises or, where applicable, **on the website of the controller**" (reg 8(1));
   - breaching reg 3(4) or 8(1) is an offence: fine up to Rs 100,000 and imprisonment up to 5 years (reg 9).
-  - The Office's August 2026 guidance notes allow case-by-case treatment for organisations without employees, sole traders and micro organisations, and other means of publication where there is no website.
+  - Certification: the Office opened registration on 11 December 2026; training batches run from 2027. Lack of certification is not among the reg 9 offences.
+  - The Office's Guidance Notes (October 2026) say no exemption may be assumed, foreign certificates do not count and outsourcing is not accepted; they allow case-by-case treatment for organisations without employees, sole traders and micro organisations, and other means of publication where there is no website.
 
 ### 1.5 Information at collection (s.23(2))
 
@@ -128,7 +129,7 @@ There is **no adequacy mechanism**: hosting, analytics, e-mail, CRM or AI servic
 
 ### 1.12 Rights (ss.37-41)
 
-- **Access** (s.37): on written request, free of charge, within **one month** (extendable once by one month); refusal must be explained; a Rs 100 fee or refusal only for manifestly excessive requests.
+- **Access** (s.37): on written request, free of charge, within **one month** (extendable once by one month); refusal must be explained; a Rs 100 fee (Rs 300 once the 2026 Fees Regulations are in force) or refusal only for manifestly excessive requests.
 - **Automated decisions** (s.38): right not to be subject to a decision based solely on automated processing, including profiling, with legal or similarly significant effects, unless necessary for a contract, authorised by law, or based on explicit consent, with safeguards.
 - **Rectification, erasure, restriction** (s.39): rectify without undue delay; erase when no longer necessary, consent withdrawn, objection upheld or processing unlawful; inform others of erasure of published data.
 - **Objection** (s.40): in writing, at any time; for **direct marketing** (defined as "the communication of any advertising or marketing material which is directed to any particular individual") the objection is absolute.
@@ -184,16 +185,16 @@ The Commissioner can also issue enforcement notices (s.9), information notices (
 
 ## 2. Other Mauritian laws that affect websites
 
-Status markers: *(pending)* = enacted, commencement not confirmed; *(unverified)* = from a dated consolidation or an inference.
+Status markers: *(pending)* = not in force; *(unverified)* = from a dated consolidation or an inference.
 
 ### 2.1 Electronic Transactions Act 2000 (Act No. 23 of 2000)
 
 - In force 1 August 2001 and 1 December 2010; amended 2009, 2015, 2019.
 - Electronic records, writing, signatures and contracts are legally recognised (ss.5-14); excluded: wills and prescribed documents (s.4(2)); attribution (s.12), acknowledgement of receipt (s.13), time and place of dispatch (s.14).
 - s.9: no liability for network service providers that "merely provide access" to third-party material (subject to legal or court orders to remove or block).
-- **Electronic Transactions (Amendment) Act 2026 (Act No. 5 of 2026)**, assented 25 May 2026, in force on proclamation *(pending)*: s.14A (online listings are invitations to treat unless clearly binding), s.14B (contracts formed by automated systems are valid), **s.14C (input-error correction; without it the buyer may withdraw the affected part)**, **s.14D (contract terms made available in a clear and accessible manner)**, s.14(5)(bb) (a domain or e-mail address does not presume where a business is located).
+- **Electronic Transactions (Amendment) Act 2026 (Act No. 5 of 2026)**, **in force since 25 September 2026** (Proclamation No. 16 of 2026): s.14A (online listings are invitations to treat unless clearly binding), s.14B (contracts formed by automated systems are valid), **s.14C** (a natural person who makes an input error in an automated system that gives no opportunity to correct it may withdraw the affected part if they (a) notify the other party as soon as possible and (b) have had no material benefit), **s.14D** (where terms are negotiated by electronic communications, each party provides the other with them "in a clear and accessible manner"), s.14(5)(bb) (a domain or e-mail address does not presume where a business is located).
 - Offences mostly concern certification authorities (catch-all s.47(9): up to Rs 50,000 and/or 6 months).
-- Sources: https://www.icta.mu/documents/2021/08/eta.pdf ; https://www.icta.mu/documents/2026/06/ETA_Act2026.pdf
+- Sources: Proclamation No. 16 of 2026 https://supremecourt.govmu.org/system/files/legislation/19464839/no-16-fix-date-coming-operation-electronic-transactions-amendment-act-2026_1.pdf ; https://www.icta.mu/documents/2021/08/eta.pdf ; https://www.icta.mu/documents/2026/06/ETA_Act2026.pdf
 
 ### 2.2 Consumer protection
 
@@ -208,7 +209,7 @@ Status markers: *(pending)* = enacted, commencement not confirmed; *(unverified)
 | s.7C | Price reductions show the lowest price of the previous 30 days |
 | ss.8, 8A | No selling above the displayed price; lowest of several prices applies |
 | s.9, s.9A | Misleading price indications by any means; correction of obvious price errors |
-| ss.30A-30C, 31, 32 | Fixed penalties; up to Rs 100,000 and 3 years; repayment of overcharges |
+| ss.7(3), 30A-30C, 31, 32 | Price or VAT status not shown: up to Rs 500,000 and 7 years (s.7(3), since 2024). Fixed penalties; otherwise up to Rs 100,000 and 3 years; repayment of overcharges |
 | s.35(2)(a)(ixa)-(ixb) | Power to make rules on online transactions and online prices (none found yet) |
 
 Regulations: Price Label Regulations 2026 (GN 60 of 2026, from 1 July 2026; web application unclear); Coupons and Gift Vouchers Regulations 2025 (GN 64 of 2025: electronic codes, terms and expiry stated, vouchers valid at least 6 months plus 3 months' grace, 1 month's notice before expiry, no bait advertising; fines Rs 10,000-100,000).
@@ -219,7 +220,7 @@ Regulations: Price Label Regulations 2026 (GN 60 of 2026, from 1 July 2026; web 
 
 **Code Civil Mauricien**: hidden-defects guarantee (arts 1641-1649, claim within a "bref délai"); eviction guarantee (art. 1625); capacity of minors (art. 1123); civil liability (arts 1382-1383).
 
-**Not in Mauritian law:** a general cooling-off period for distance sales (only VAITOS s.33 for token purchases) and any pending Consumer Protection Bill (only an archived 2013 draft).
+**Not in Mauritian law:** a general cooling-off period for distance sales (only VAITOS s.33 for token purchases). A new Consumer Protection Bill is being drafted (Cabinet, 10 October 2025: merges the Consumer Protection Act and the Fair Trading Act and bans unfair contract terms) and an e-commerce bill was announced (Budget Speech 2026-2027, para 118); neither had been introduced on 24 December 2026.
 
 Regulator: Ministry of Commerce and Consumer Protection (Consumer Affairs Unit). Sources: https://commerce.govmu.org/Pages/Legislations/Acts-and-Regulations.aspx
 
@@ -230,7 +231,7 @@ Regulator: Ministry of Commerce and Consumer Protection (Consumer Affairs Unit).
 - **s.23 failure to moderate:** the administrator of an online account must moderate and control "undesirable content" brought to its attention by an investigatory authority (up to Rs 1 million and 20 years' penal servitude). A MITCI communiqué of August 2026 reminded administrators of this duty.
 - Investigations: preservation of traffic data for 90 days (s.26), production orders including against service providers offering services in Mauritius (s.27), search and seizure, interception, deletion orders (ss.28-31); disclosing an investigation is an offence (s.24).
 - Critical information infrastructure (Part V): designation (s.33), directions (s.34), incident reporting to the National Cybersecurity Committee (s.35), annual independent IT security audit (s.37). **CII Designation Regulations 2026** (GN 113 of 2026, in force 1 June 2026): financial services, public service, ICT and broadcasting, energy and water, transport; 12-month transition.
-- CERT-MU (Part VI) runs voluntary incident reporting: MAUCORS https://maucors.govmu.org, incident@cert.govmu.org, hotline 800 2378.
+- CERT-MU (Part VI) runs voluntary incident reporting. **Cyber@86999** (call 86999) replaced MAUCORS+ on 10 December 2026: https://mitci.govmu.org/mitci/cyber86999-launched-to-strengthen-national-cybercrime-reporting-and-victim-assistance/
 - Sources: https://www.icta.mu/documents/2021/12/cybersecurity_act_2021.pdf ; https://cert-mu.govmu.org
 
 ### 2.4 Information and Communication Technologies Act 2001 (Act No. 44 of 2001)
@@ -251,14 +252,14 @@ Regulator: Ministry of Commerce and Consumer Protection (Consumer Affairs Unit).
 - Standard rate 15%; registration threshold Rs 3 million (from 1 October 2025).
 - **Digital services by foreign suppliers** (Part IIIA, s.14A): in force 1 January 2026; from 1 October 2026 B2C only and above Rs 3 million; customer location by two matching indicators (s.14A(4)); online-marketplace commissions added; tax-representative requirement repealed (Finance Act 2026).
 - VAT invoices (s.20(2)); only registered persons may show VAT (s.20(5)).
-- **E-invoicing** (s.20A; VAT (E-invoicing) Regulations 2023, GN 132 of 2023): QR code and invoice registration number from the MRA platform. Phases: Rs 100 million+ large taxpayers 15 May 2024; others Rs 100 million+ 1 August 2025; Rs 80 million+ 30 June 2026; **Rs 40 million+ 1 September 2026**; or on MRA notice. Penalty from 1 October 2026: Rs 5,000 per day, capped at Rs 1 million per 12 months (s.20B).
+- **E-invoicing** (s.20A; not using it is an offence, up to Rs 500,000 and 24 months, s.20E; VAT (E-invoicing) Regulations 2023, GN 132 of 2023): QR code and invoice registration number from the MRA platform. Phases: Rs 100 million+ large taxpayers 15 May 2024; others Rs 100 million+ 1 August 2025; Rs 80 million+ 30 June 2026; **Rs 40 million+ 1 September 2026**; or on MRA notice. Penalty from 1 October 2026: Rs 5,000 per day, capped at Rs 1 million per 12 months (s.20B).
 - VAT numbers: 8 digits.
 - Sources: https://www.mra.mu/download/VATAct.pdf ; https://www.mra.mu/index.php/e-invoicing
 
 ### 2.7 Equality and disability
 
 - **Equal Opportunities Act 2008 (Act No. 42 of 2008)**: direct and indirect discrimination (ss.5-6) on grounds of status, including impairment; goods, services and facilities (s.18); complaints to the Equal Opportunities Commission within 12 months (s.28).
-- **Protection and Promotion of the Rights of Persons with Disabilities Act 2024 (Act No. 1 of 2024)**: discrimination offence (s.5, up to Rs 200,000 and 5 years); no web-accessibility provisions; commencement *(unverified)*.
+- **Protection and Promotion of the Rights of Persons with Disabilities Act 2024 (Act No. 1 of 2024)**: discrimination offence (s.5, up to Rs 200,000 and 5 years); no web-accessibility provisions; **not in force**: it needs a proclamation (s.61), and the Attorney-General's portal lists it as "Not into operation" on 24 December 2026.
 - UN CRPD ratified 8 January 2010 (reservation on Art. 9.2(d)-(e) only). No binding web-accessibility standard.
 
 ### 2.8 Intellectual property
@@ -268,24 +269,35 @@ Regulator: Ministry of Commerce and Consumer Protection (Consumer Affairs Unit).
 
 ### 2.9 Children
 
-- **Children's Act 2020 (Act No. 13 of 2020)**: child = under 18 (s.2); child sexual abuse material including via ICT (s.21); grooming (s.22); sale of alcohol to a child (s.23); bullying including by ICT (s.26); no identification of child victims, witnesses or offenders in media including online (s.27); courts may order removal of material (s.70(4)(b)). Commencement *(unverified)*.
+- **Children's Act 2020 (Act No. 13 of 2020)**: child = under 18 (s.2); child sexual abuse material including via ICT (s.21); grooming (s.22); sale of alcohol to a child (s.23); bullying including by ICT (s.26); no identification of child victims, witnesses or offenders in media including online (s.27); courts may order removal of material (s.70(4)(b)). In force since 24 January 2022 (Proclamation No. 6 of 2022).
 - Age of majority 18 (Code Civil arts 388, 488).
 
 ### 2.10 Sector laws
 
 | Law | Website-relevant provisions |
 |---|---|
-| Gambling Regulatory Authority Act 2007 (Act No. 9 of 2007) | Lottery includes internet and social-media promotional draws (s.2(ba)); licences for lotteries (s.90) and interactive gambling (s.91, Mauritius-incorporated companies); offshore sites barred and blockable (s.91A); unlicensed activity or advertising (s.134); age 21 for casino-type gambling (s.140); no inviting minors (s.141); advertising rules (s.156). Source: https://www.mra.mu/download/GRAActConsolidated.pdf |
-| Financial Services Act 2007 | Licence to carry on or hold out financial services (s.14); advertising restrictions (s.31); register of licensees (s.26) |
+| Gambling Regulatory Authority Act 2007 (Act No. 9 of 2007) | Lottery includes internet and social-media promotional draws (s.2(ba)); licences for lotteries (s.90) and interactive gambling (s.91, Mauritius-incorporated companies); offshore sites barred and blockable (s.91A); unlicensed activity or advertising (s.134); age 21 for casino-type gambling (s.140); no inviting minors (s.141); **no advertising of gambling activities in any manner** (s.156, replaced from 9 August 2025). Source: https://www.mra.mu/download/GRAActConsolidated.pdf |
+| Financial Services Act 2007 | Licence to carry on or hold out financial services (s.14); moneylending, companies only (s.14A); credit finance, factoring, leasing, peer-to-peer lending and crowdfunding (Second Schedule); advertising restrictions (s.31); register of licensees (s.26) |
 | Securities Act 2005; Insurance Act 2005 | Investment dealer/adviser licences (ss.29-30); securities advertisements (s.145). Insurance licences (s.7), intermediaries (s.70), restricted words in names (s.120), misleading adverts (s.121) |
 | Virtual Asset and Initial Token Offering Services Act 2021 (Act No. 21 of 2021) | VASP licence (s.7); local office (s.10); token issuers (ss.23, 27); adverts (s.31); 72-hour withdrawal (s.33); **no solicitation of Mauritian investors unless licensed (s.34A, 2026)** |
-| National Payment Systems Act 2018 (Act No. 17 of 2018) | Payment service licence from the Bank of Mauritius (s.9); fees shown where payment is initiated (s.13); clear terms (s.14) |
+| National Payment Systems Act 2018 (Act No. 17 of 2018) | Payment service licence from the Bank of Mauritius (s.9); fees shown where payment is initiated (s.13); clear terms (s.14). Guideline for Payment Aggregators (effective 31 August 2026): licence or approval, marketplaces included; merchants may not keep card data |
 | Banking Act 2004 | Only banks may use "bank" in names or adverts (s.4) |
 | Tourism Authority Act 2006 | Accommodation certificate (s.25A); tourist enterprise licence (s.26) and display (s.31A); holding out without a licence (s.39); misleading adverts (s.116); tourist fee EUR 3 per night from 1 October 2025 (Part IVA) |
 | Pharmacy Act 1983 | No advertising of pharmaceutical products to the public (s.41) |
 | Public Health (Restrictions on Tobacco Products) Regulations 2022 (GN 139 of 2022) | No internet sales (reg 4(1)(f)); total advertising ban, incl. social media (reg 6); covers vapes |
 | Excise Act | No alcohol sales to under-18s; notice displayed (s.15) |
-| Non-Citizens (Property Restriction) Act 1975; Real Estate Agent Authority Act 2020 | Certificate for non-citizen purchases unless exempt (s.3); agent registration (s.16); adverts must name the agent (s.25(1)(f)) |
+| Non-Citizens (Property Restriction) Act 1975; Real Estate Agent Authority Act 2020 | Certificate for non-citizen purchases unless exempt (s.3); agent registration (s.16); adverts must name the agent (s.25(1)(f)), in force since 1 August 2026 (Proclamation No. 14 of 2026); adverts clearly display the agent's full name **and registration certificate number** (GN 126 of 2026 reg 7) |
+| Food Act 2022 (Act No. 12 of 2022); Food Regulations 2024 (GN 142 of 2024) | False or misleading food advertising (reg 23); no advertising of infant formula (reg 112(a)); package labels (reg 4); penalty s.23. They replace the Food Act 1998 and the Food Regulations 1999 |
+| Hire Purchase and Credit Sale Act 1964 | Nine price items displayed with the goods (s.4); adverts must carry the over-indebtedness statement (s.20A, up to Rs 50,000); credit sale 50% down and 12 months at most, hire purchase 30 months at most (First Schedule) |
+| Equal Opportunities Act 2008; Workers' Rights Act 2019 | No discrimination in job adverts and access to employment (EOA s.10; WRA s.5) |
+| Private Recruitment Agencies Act 2023 (Act No. 13 of 2023); Regulations 2025 (GN 98 of 2025) | Licence, including online platforms (ss.2, 4); no fees charged to workers (s.5); licence displayed (s.11); no misleading adverts (s.21) |
+| Medical Council, Dental Council, barristers' and attorneys' codes | No advertising or self-promotion to attract patients or clients; none mentions websites |
+| Higher Education Act 2017; Mauritius Qualifications Authority Act 2001; Act No. 17 of 2006 | Registration; accreditation of the institution's programme accreditation process (s.17, since 9 August 2025); licence for agents recruiting students for overseas institutions (Act 17 of 2006 ss.4, 9) |
+| Environment (Control of Single Use Plastic Products) Regulations 2020 (GN 156 of 2020, amended by GN 97 of 2025) | No sale or supply of listed non-biodegradable single-use plastics (reg 4) |
+| National symbols Act 2022 (Act No. 5 of 2022) | No use of the Arms or National Flag in business or advertising without the Prime Minister's written authorisation (s.15; up to Rs 100,000 and 2 years) |
+| Independent Broadcasting Authority Act 2000 | Broadcasting licence, including scheduled television over IP (ss.2, 18, 37) |
+
+Official links for the rows from the Food Act down are in the Sources lists of `checks-mauritius-sectors.md` and `checks-mauritius-business.md`.
 
 ### 2.11 Criminal Code (Cap. 195): online speech
 
@@ -312,3 +324,4 @@ No AI law or bill. The National AI Strategy ("AI for Mauritius", 2026) favours s
 | Tourism Authority | https://www.tourismauthority.mu |
 | Equal Opportunities Commission | https://eoc.govmu.org |
 | National Assembly (Acts and bills) | https://mauritiusassembly.govmu.org |
+| Attorney-General's Office: consolidated laws with commencement dates | https://lawsofmauritius.govmu.org/portal/ |

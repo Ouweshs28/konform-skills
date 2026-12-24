@@ -2,11 +2,12 @@
 
 | | |
 |---|---|
-| Repository | [[repo name / path]] at commit [[short SHA, or "not a git repository - files as of YYYY-MM-DD"]] |
+| Repository | [[repo name / path]] at commit [[short SHA, or "not a git repository - files as of YYYY-MM-DD"; for a project inside a larger repository, give its folder too]] |
 | Date | [[YYYY-MM-DD]] |
 | Prepared with | `konform-skills` skill [[version]] (law reviewed [[last-reviewed date from SKILL.md]]) by [[agent / model]] |
 | Scope | [[whole repository / listed paths]] - static review of source code, templates, content and configuration |
-| Jurisdictions assessed | Mauritius (primary); [[EU / UK / US / South Africa / India / none]] |
+| Jurisdictions assessed | Mauritius (primary); [[EU / UK / US / Switzerland / South Africa / India / other / none]] |
+| Previous audit | [[date and commit of the last report, or "first audit"]] |
 
 > **Not legal advice.** This report is an evidence-based technical review that helps you find and fix likely compliance gaps. Laws change and some duties cannot be verified from code. Confirm significant decisions with a Mauritian legal practitioner or the Data Protection Office.
 
@@ -18,13 +19,29 @@
 |---|---|---|---|---|
 | [[n]] | [[n]] | [[n]] | [[n]] | [[n]] |
 
-Counts are FAIL and PARTIAL **root causes**; manual checks are counted separately.
+Counts are FAIL and PARTIAL **root causes**; manual checks, store-policy findings and accepted findings are counted separately.
 
 **Top priorities**
 
 1. [[Finding ID - one-line action]]
 2. [[...]]
 3. [[...]]
+
+### Changes since the last audit
+
+*Re-audits only; delete otherwise.*
+
+| Finding | Before | Now | Outcome | Evidence |
+|---|---|---|---|---|
+| [[MU-DPA-05: analytics before consent]] | [[FAIL, High]] | [[PASS]] | [[Fixed / Improved / Open / Returned / New / No longer applies]] | `[[path:line]]` |
+
+### Deadlines ahead
+
+Dated duties in the reference files that fall within about 90 days of the report or have passed recently.
+
+| Date | Duty | Check |
+|---|---|---|
+| [[1 January 2027]] | [[Publish the data protection officer's contact details on the website (or at the premises)]] | [[MU-DPA-14]] |
 
 ## 2. Context and applicable law
 
@@ -44,7 +61,8 @@ Counts are FAIL and PARTIAL **root causes**; manual checks are counted separatel
 | EU (GDPR, ePrivacy, consumer, EAA, AI Act) | [[...]] | [[...]] |
 | UK | [[...]] | [[...]] |
 | US (CalOPPA, CCPA, COPPA) | [[...]] | [[...]] |
-| South Africa / India / other | [[...]] | [[...]] |
+| [[Switzerland / South Africa / India / Australia / UAE / other]] | [[...]] | [[...]] |
+| Technical packs: mobile app, AI features | [[Yes/No]] | [[...]] |
 
 ## 3. Findings overview
 
@@ -53,6 +71,16 @@ Status: **FAIL** (requirement absent or contradicted), **PARTIAL** (mechanism ex
 | # | ID (also fails) | Finding | Status | Severity | Evidence | Legal basis | Fix (one line) |
 |---|---|---|---|---|---|---|---|
 | 1 | [[MU-DPA-05 (EU-COOK-01, EU-COOK-02)]] | [[Google Analytics loads before consent]] | FAIL | High | `[[app/layout.tsx:23]]` | [[DPA 2017 s.28, s.23; ePrivacy Art. 5(3)]] | [[Gate GA behind opt-in consent]] |
+
+When the severity comes from a foreign law and the Mauritian one is lower, show both: "High (EU); Medium (Mauritius)".
+
+**Store policy** (mobile apps only; contract rules of Apple and Google, not law): [[MOB-* IDs with one-line fixes]].
+
+**Accepted by the owner** (from `konform.md`; not in the totals, except Critical or past their review date):
+
+| ID | Finding | Reason given | Review date |
+|---|---|---|---|
+| [[SEC-15]] | [[no security.txt]] | [[...]] | [[YYYY-MM-DD]] |
 
 **Passed:** [[IDs, one line]]. **Not applicable:** [[IDs with a short reason, one line]]. **Not covered by this skill:** [[topics, one line]].
 
@@ -94,10 +122,10 @@ Durations come from the code or the vendor's documentation; write "check on the 
 
 ## 6. Manual checks
 
-Things the code cannot show (every MANUAL check). Ask the owner to confirm each one; give the check ID and the severity if the answer is "no".
+Things the code cannot show (every MANUAL check). Ask the owner to confirm each one; count **lines**, one per question; give the check ID and the severity if the answer is "no". Answers already in `konform.md` read "confirmed by the owner on [date]".
 
-- [ ] Registered as controller (and processor, if applicable) with the Data Protection Office, certificate valid (DPA s.14-18; online register at https://dpo.govmu.org)
-- [ ] Data protection officer designated (s.22(2)(e)); from 1 January 2027 a certified staff member, notified to the Office within 14 days, contact details published on the website (GN 117 of 2026)
+- [ ] Registered as controller (and processor, if applicable) with the Data Protection Office, certificate valid (DPA s.14-18; online register at https://dpo.govmu.org) - MU-DPA-13, High
+- [ ] Data protection officer designated (s.22(2)(e)); from 1 January 2027 a certified staff member, notified to the Office within 14 days, contact details published on the website or at the premises (GN 117 of 2026) - MU-DPA-14, High
 - [ ] Record of processing operations kept (s.33)
 - [ ] DPIA done for high-risk processing such as profiling for targeted ads or AI systems (s.34)
 - [ ] Transfers abroad covered: safeguards proven to the Commissioner through the e-DPO portal, or another s.36 condition
@@ -114,16 +142,16 @@ Things the code cannot show (every MANUAL check). Ask the owner to confirm each 
 | Next 30 days | [[...]] | [[...]] | [[...]] |
 | Next 90 days | [[...]] | [[...]] | [[...]] |
 
-## 7b. What already works
+## 8. What already works
 
 - [[Positive findings with evidence: e.g. HSTS configured in `next.config.js:14`]]
 
-## 8. Limitations
+## 9. Limitations
 
 - Static review of the repository at the commit above; the running site may differ (content in a CMS or database, tag-manager containers, hosting headers).
 - Keyword and code checks show whether something is present, not whether wording is legally adequate.
 - [[Anything you could not access or verify]]
 
-## 9. Sources
+## 10. Sources
 
 [[List every statute, regulation and guidance document cited, with links from the skill's references, and the date the law was last reviewed.]]

@@ -2,7 +2,7 @@
 Terms of sale template for an online shop or booking site operated from Mauritius and selling to consumers.
 Fill every [[placeholder]], delete what does not apply, keep the wording balanced (Fair Trading Act 1979 s.4).
 Show the terms before the order button and send them with the order confirmation.
-Items marked (pending) reflect the Electronic Transactions (Amendment) Act 2026, awaiting proclamation: following them now is good practice.
+The review step in section 5 reflects the Electronic Transactions Act s.14C, in force since 25 September 2026.
 Not legal advice: have the final text reviewed.
 -->
 
@@ -25,7 +25,7 @@ We describe our products and services as accurately as possible. Listings show w
 ## 4. Prices
 
 - Prices are in **Mauritian rupees (Rs)** and are **VAT inclusive** [[or state "VAT zero-rated" / "VAT exempt (nil)" where applicable]].
-- Delivery charges and any other compulsory charges [[, including the tourist fee of EUR 3 per person per night where applicable]] are shown **before** you place your order and included in the total.
+- Delivery charges and any other compulsory charges [[, including the tourist fee of EUR 3 per tourist aged 12 or over per night where applicable]] are shown **before** you place your order and included in the total.
 - [[If other currencies are displayed: "Prices in [[currency]] are converted at [[rate/source]]; card payments are converted by your card scheme at its own rate and may include a commission of [[...]]."]]
 - If a price shown is obviously wrong, we will tell you before confirming your order and you may cancel at no cost.
 
@@ -38,7 +38,7 @@ We describe our products and services as accurately as possible. Listings show w
 
 ## 6. Payment
 
-We accept [[cards / MCB Juice / my.t money / bank transfer / ...]] through licensed payment providers. We do not store your full card details. [[Any payment fee is shown before you pay.]]
+We accept [[cards / MCB Juice / my.t money / bank transfer / ...]] through licensed payment providers. We do not store your card details. [[Any payment fee is shown before you pay.]]
 
 ## 7. Delivery
 
@@ -80,6 +80,6 @@ These terms are governed by the laws of the Republic of Mauritius, and the court
 ## [[Optional]] Consumers in the European Union (including Réunion and Mayotte)
 
 - **Right of withdrawal:** you may withdraw from a distance contract within **14 days** without giving a reason (from delivery for goods, from conclusion for services). Use the **"Withdraw from contract here"** function in [[your account / order page / link]], or send us the model withdrawal form below or any clear statement. We refund all payments, including standard delivery costs, within 14 days, and may wait until we receive the goods back. [[You pay the direct cost of returning the goods.]]
-- **Exceptions:** no withdrawal right for [[accommodation, car rental, catering or leisure services booked for a specific date or period; personalised goods; sealed goods unsealed after delivery for health or hygiene reasons; digital content supplied with your consent]].
+- **Exceptions:** no withdrawal right for [[accommodation, car rental, catering or leisure services booked for a specific date or period; personalised goods; perishable goods; sealed goods unsealed after delivery for health or hygiene reasons; digital content supplied with your consent]].
 - **Legal guarantee of conformity:** at least 2 years under the law of your country.
 - **Model withdrawal form:** "To [[Legal name, address, e-mail]]: I/We hereby give notice that I/we withdraw from my/our contract of sale of the following goods / for the provision of the following service: [[...]], ordered on [[date]] / received on [[date]], name of consumer(s), address of consumer(s), signature (only if on paper), date."

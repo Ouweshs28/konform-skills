@@ -12,7 +12,7 @@ including for Mauritian sites (equal access for persons with disabilities). Be h
 
 ## Standard we aim for
 
-We aim to meet the **Web Content Accessibility Guidelines (WCAG) 2.2, level AA**[[, which includes the requirements of EN 301 549 / WCAG 2.1 AA referenced by the European Accessibility Act]].
+We aim to meet the **Web Content Accessibility Guidelines (WCAG) 2.2, level AA**[[, which also covers the WCAG 2.1 AA criteria used by the European standard EN 301 549 v3.2.1]].
 
 ## Current status
 

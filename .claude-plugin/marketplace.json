@@ -6,13 +6,13 @@
   },
   "metadata": {
     "description": "Agent skills for website and web-app legal compliance in Mauritius, with international coverage.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "konform",
       "description": "Audit a website or web-app repository for Mauritian law (Data Protection Act 2017 and more) and international rules, then fix the gaps.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "source": "./",
       "strict": false,
       "skills": [

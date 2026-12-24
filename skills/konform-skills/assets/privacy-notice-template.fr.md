@@ -102,6 +102,18 @@ Nous pouvons mettre à jour cette politique. La date de « dernière mise à jou
 
 <!-- ===================== COMPLÉMENTS OPTIONNELS ===================== -->
 
+## [[Optionnel]] Assistant d'intelligence artificielle
+
+<!-- À garder si le site ou l'application envoie les messages des visiteurs à un modèle d'IA. Vérifiez d'abord les réglages réels du fournisseur (references/checks-ai.md). -->
+
+Notre assistant est un **système d'intelligence artificielle**, pas une personne, et peut se tromper. Lorsque vous l'utilisez, vos messages [[et : les détails de votre commande ou réservation]] sont traités par [[fournisseur, pays]] pour produire la réponse. Le fournisseur [[ne les utilise pas pour entraîner ses modèles]] et les conserve pendant [[durée]] ; nous conservons la conversation pendant [[durée]]. N'indiquez pas de données de santé, d'identité ou de paiement. L'assistant ne prend aucune décision à votre sujet : pour [[les commandes, remboursements, crédits]], c'est un membre de notre équipe qui décide. Pour parler à une personne, contactez [[...]].
+
+## [[Optionnel]] Application mobile
+
+<!-- À garder si vous publiez une application ; le texte doit correspondre aux formulaires des magasins d'applications. -->
+
+L'application demande les autorisations suivantes, que vous pouvez refuser ou retirer dans les réglages de votre téléphone : [[autorisation : raison]]. Vous pouvez supprimer votre compte et vos données dans l'application ([[Réglages > Supprimer le compte]]) ou sur [[page web publique]].
+
 ## [[Optionnel]] Visiteurs de l'Union européenne (RGPD)
 
 <!-- À conserver si le site cible ou suit des personnes dans l'UE, y compris à La Réunion et à Mayotte (RGPD art. 3(2)). -->

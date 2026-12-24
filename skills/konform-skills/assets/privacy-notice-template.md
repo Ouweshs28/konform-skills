@@ -103,6 +103,18 @@ We may update this notice. The "Last updated" date shows the latest version; sig
 
 <!-- ===================== OPTIONAL ADD-ONS ===================== -->
 
+## [[Optional]] AI assistant
+
+<!-- Keep if the site or app sends what people type to an AI model. Check the provider's real settings first (references/checks-ai.md). -->
+
+Our assistant is an **AI system**, not a person, and can make mistakes. When you use it, your messages [[and: your order or booking details]] are processed by [[provider, country]] to produce the answer. The provider [[does not use them to train its models]] and keeps them for [[period]]; we keep the conversation for [[period]]. Please do not type health, identity or payment details. The assistant does not take decisions about you: for [[orders, refunds, credit]], a member of our team decides. To speak to a person, contact [[...]].
+
+## [[Optional]] Mobile app
+
+<!-- Keep if you publish an app; it must match the store privacy forms. -->
+
+The app asks for these permissions, which you can refuse or withdraw in your phone's settings: [[permission: reason]]. You can delete your account and data in the app ([[Settings > Delete account]]) or at [[public web page]].
+
 ## [[Optional]] Visitors in the European Union (GDPR)
 
 <!-- Keep if the site targets or monitors people in the EU, including Réunion and Mayotte (GDPR Art. 3(2)). -->

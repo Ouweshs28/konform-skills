@@ -1,8 +1,8 @@
 # Mauritius checks: data protection
 
-Run these first, for every site in the Mauritius pack (`scoping.md`). **Law reviewed: 11 October 2026.** Citations are to the Data Protection Act 2017 (DPA) unless stated; more detail, penalties and sources are in `mauritius-law-digest.md` (open it only when you need more than the check says). E-commerce, tax, content, accessibility and sector checks are in `checks-mauritius-business.md`. Letters A-N refer to the inventory in `repo-scan-playbook.md`.
+Run these first, for every site in the Mauritius pack (`scoping.md`). **Law reviewed: 24 December 2026.** Citations are to the Data Protection Act 2017 (DPA) unless stated; more detail, penalties and sources are in `mauritius-law-digest.md` (open it only when you need more than the check says). E-commerce, tax, content and accessibility checks are in `checks-mauritius-business.md`, sector rules in `checks-mauritius-sectors.md`. Letters A-N refer to the inventory in `repo-scan-playbook.md`.
 
-Each check gives: the **requirement** and its legal basis, what to **look for** in the repository, when it **fails**, the default **severity**, and the **fix**. "Fails if" describes non-compliance: use **FAIL** when the requirement is absent or contradicted, **PARTIAL** when a mechanism exists but is incomplete (e.g. a notice missing some items). Items marked *(pending)* are enacted but not confirmed in force; report them as "upcoming" good practice, not as breaches.
+Each check gives: the **requirement** and its legal basis, what to **look for** in the repository, when it **fails**, the default **severity**, and the **fix**. "Fails if" describes non-compliance: use **FAIL** when the requirement is absent or contradicted, **PARTIAL** when a mechanism exists but is incomplete (e.g. a notice missing some items). Items marked *(pending)* are not in force: report them as "upcoming", not as breaches.
 
 ## Data protection (MU-DPA)
 
@@ -90,7 +90,7 @@ Each check gives: the **requirement** and its legal basis, what to **look for** 
 
 - **Requirement:** personal data may leave Mauritius only if the controller or processor has **provided the Commissioner with proof of appropriate safeguards** (s.36(1)(a), done through the e-DPO portal), or with the person's **explicit consent** after being told the risks, or when necessary for a contract with or in the interest of the person, legal claims, vital interests, public interest provided by law, or (narrowly) compelling legitimate interests (s.36(1)(b)-(d)). Prior authorisation is needed where safeguards cannot be provided (s.35(1)). The notice must disclose transfers (s.23(2)(j)). There is no adequacy list.
 - **Look for:** D (hosting and database regions), F (every foreign service: analytics, e-mail, CRM, chat, AI APIs, payment, CDN), privacy notice wording.
-- **Fails if:** foreign services are used and transfers are not disclosed; no evidence of a s.36 condition (usually MANUAL).
+- **Fails if:** foreign services are used and the notice does not disclose the transfer. The s.36 condition itself is a separate MANUAL item under the same ID: ask for the proof given to the Commissioner.
 - **Severity:** Medium (High for special-category data or large volumes).
 - **Fix:** list recipients and countries in the notice; file transfer safeguards through the e-DPO portal; prefer regions and vendors with strong contractual safeguards.
 
@@ -104,16 +104,16 @@ Each check gives: the **requirement** and its legal basis, what to **look for** 
 
 ### MU-DPA-13: Registration with the Data Protection Office
 
-- **Requirement:** "no person shall act as controller or processor unless he or it is registered with the Commissioner" (s.14). Certificates last 3 years (s.16(3)); renew at least 3 months before expiry (s.18(1)); notify changes within 14 days (s.17). Fees: Rs 1,000 / 1,500 / 2,500 by headcount (GN 152 of 2020). Online only, via https://dpo.govmu.org.
+- **Requirement:** "no person shall act as controller or processor unless he or it is registered with the Commissioner" (s.14). Certificates last 3 years (s.16(3)); renew at least 3 months before expiry (s.18(1)); notify changes within 14 days (s.17). Fees per certificate: Rs 1,000 (up to 5 employees), Rs 1,500 (6-25), Rs 2,500 (more than 25) (GN 152 of 2020; Cabinet approved a revision on 11 December 2026, so check the current fee). Online only, via https://dpo.govmu.org. The Office's deadline for unregistered organisations expired on 2 July 2026.
 - **Look for:** not visible in code. Some sites state a registration number in the notice or footer.
 - **Status:** MANUAL - ask whether the organisation (and any processor role it has, e.g. an agency hosting client data) is registered and the certificate is current; suggest checking the public register (https://dpo.govmu.org/dpoPortal/registerList.jsf).
 - **Severity if not registered:** High (offence under s.43).
 
 ### MU-DPA-14: Data protection officer
 
-- **Requirement:** every controller designates "an officer responsible for data protection compliance issues" (s.22(2)(e)) and gives the DPO's contact details at collection (s.23(2)(a)). **From 1 January 2027** (GN 117 of 2026): the DPO must be a certified staff member, be notified to the Office within 14 days, and the controller "shall publish the contact details of the data protection officer ... where applicable, on the website" (reg 8(1)); breach of reg 3(4) or 8(1) is an offence (reg 9).
+- **Requirement:** every controller designates "an officer responsible for data protection compliance issues" (s.22(2)(e)) and gives the DPO's contact details at collection (s.23(2)(a)). **From 1 January 2027** (GN 117 of 2026): the DPO must be a certified staff member, be notified to the Office within 14 days, and the controller "shall publish the contact details of the data protection officer" at a conspicuous place on its premises **or**, "where applicable, on the website of the controller" (reg 8(1)): for an organisation with a website, publishing there is the safe reading; breach of reg 3(4) or 8(1) is an offence (reg 9). The Office opened registration for its certification only on 11 December 2026 and training runs from 2027, so many organisations cannot be certified on 1 January: certification itself is not covered by the reg 9 offence. The Office's Guidance Notes (October 2026) allow case-by-case treatment for sole traders, micro organisations and organisations without employees: tell them to ask the Office rather than assume an exemption.
 - **Look for:** B (privacy notice, footer, contact page), A (DPO e-mail such as `dpo@`).
-- **Fails if:** no DPO contact in the notice; from 2027, no DPO contact on the website.
+- **Fails if:** no DPO contact in the privacy notice (s.23(2)(a)). From 2027, contact in the notice only counts as published on the website; if there is none anywhere, ask whether it is displayed on the premises. Certification is MANUAL: ask for the certificate or proof of enrolment.
 - **Severity:** High.
 - **Fix:** publish the DPO's contact details in the notice and footer (`remediation-patterns.md` §7); confirm designation and certification (MANUAL).
 
@@ -158,13 +158,13 @@ Each check gives: the **requirement** and its legal basis, what to **look for** 
 - **Requirement:** people may not be subject to a decision based **solely** on automated processing, including profiling, that produces legal effects or similarly significant effects, unless necessary for a contract, authorised by law or based on explicit consent, with safeguards (s.38(1)-(2), (5)); never based on special categories (s.38(3)); disclose the logic and consequences (s.23(2)(g)). Mauritius has no AI law: the National AI Strategy and the FAIR Guidelines (MITCI, April 2026) are voluntary.
 - **Look for:** K - credit, insurance, recruitment or fraud scoring; automatic rejections; chatbots; what personal data is sent to AI providers.
 - **Fails if:** significant automated decisions without human review or disclosure; personal data sent to AI vendors without notice, basis or transfer condition.
-- **Severity:** High for significant automated decisions; Medium for undisclosed AI processing.
+- **Severity:** High for significant automated decisions; Medium for undisclosed AI processing (High if special-category data or whole customer records are sent).
 - **Fix:** human review, notice wording, AI disclosure (`remediation-patterns.md` §9), DPIA.
 
 ### MU-DPA-21: Outdated or wrong legal references
 
 - **Requirement:** notices must not mislead (s.21(a); s.23(2)(k)).
-- **Look for:** B - mentions of the **Data Protection Act 2004** (repealed by the DPA 2017), the **Computer Misuse and Cybercrime Act 2003** (repealed by the Cybersecurity and Cybercrime Act 2021), the **Prize Competitions Act** (repealed by the Gambling Regulatory Authority Act), the EU-US **Privacy Shield** or **Safe Harbor**, Directive 95/46/EC, a GDPR "data portability" promise presented as Mauritian law.
+- **Look for:** B - mentions of the **Data Protection Act 2004** (repealed by the DPA 2017), the **Computer Misuse and Cybercrime Act 2003** (repealed by the Cybersecurity and Cybercrime Act 2021), the **Prize Competitions Act** (repealed by the Gambling Regulatory Authority Act), the EU-US **Privacy Shield** or **Safe Harbor**, Directive 95/46/EC, the UK **Information Commissioner's Office** as today's UK regulator (now the Information Commission: UK-01), a GDPR "data portability" promise presented as Mauritian law.
 - **Severity:** Medium (Low for a stray reference).
 - **Fix:** update to current law.
 

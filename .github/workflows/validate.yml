@@ -37,6 +37,35 @@ jobs:
           done
           exit $status
 
+      - name: Check that check IDs and versions are consistent
+        run: |
+          python3 - <<'PY'
+          import collections, json, pathlib, re, sys
+          root = pathlib.Path("skills/konform-skills")
+          prefix = r"(?:MU-(?:DPA|ECOM|CYB|IP|A11Y|SECT)|EU-[A-Z]+|SEC|A11Y|MOB|LLM|UK|CH|US|ZA|IN|AU|AE|CN|CA|KE|SG)"
+          defined = collections.Counter()
+          for f in root.glob("references/checks-*.md"):
+              for line in f.read_text(encoding="utf-8").splitlines():
+                  m = re.match(rf"(?:###\s+|\|\s*)({prefix}-\d\d)\b(?=\s*[:|])", line)
+                  if m:
+                      defined[m[1]] += 1
+          errors = [f"{i} is defined {n} times" for i, n in defined.items() if n > 1]
+          for f in [*root.rglob("*.md"), pathlib.Path("README.md"), pathlib.Path("examples/README.md")]:
+              for i in sorted(set(re.findall(rf"(?<![\w-]){prefix}-\d\d\b", f.read_text(encoding="utf-8")))):
+                  if i not in defined:
+                      errors.append(f"{f}: {i} is not defined in any checks file")
+          skill = re.search(r'version: "([^"]+)"', (root / "SKILL.md").read_text(encoding="utf-8"))[1]
+          market = json.loads(pathlib.Path(".claude-plugin/marketplace.json").read_text(encoding="utf-8"))
+          gemini = json.loads(pathlib.Path("gemini-extension.json").read_text(encoding="utf-8"))
+          versions = {skill, market["metadata"]["version"], gemini["version"], *(p["version"] for p in market["plugins"])}
+          if len(versions) > 1:
+              errors.append(f"versions differ: {sorted(versions)}")
+          for e in errors:
+              print(f"::error::{e}")
+          print(f"{len(defined)} checks defined, version {skill}")
+          sys.exit(bool(errors))
+          PY
+
       - name: Check relative links in Markdown
         uses: lycheeverse/lychee-action@v2
         with:

@@ -1,0 +1,17 @@
+{
+  "name": "lakaz-lagon",
+  "private": true,
+  "version": "2.3.0",
+  "scripts": { "dev": "next dev", "build": "next build" },
+  "dependencies": {
+    "@fontsource/inter": "5.2.8",
+    "@sentry/nextjs": "11.2.0",
+    "next": "16.1.0",
+    "nodemailer": "7.0.12",
+    "openai": "6.15.0",
+    "postgres": "3.4.7",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "vanilla-cookieconsent": "3.1.0"
+  }
+}
